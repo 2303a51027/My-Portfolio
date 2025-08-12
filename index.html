@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aravind Reddy — Software Engineer</title>
+    <meta name="description" content="Portfolio — Aravind Reddy, Software Engineer" />
+    <style>
+        :root {
+            --bg: #0f1724;
+            --card: #0b1220;
+            --muted: #9aa4b2;
+            --accent: #7c5cff;
+            --glass: rgba(255, 255, 255, 0.03);
+            --radius: 12px;
+            color-scheme: dark;
+            color: #e6eef8;
+            font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        html,
+        body {
+            height: 100%;
+            margin: 0;
+            background: linear-gradient(180deg, #071028 0%, var(--bg) 100%);
+        }
+
+        .wrap {
+            max-width: 1000px;
+            margin: 28px auto;
+            padding: 20px
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px
+        }
+
+        .logo {
+            width: 52px;
+            height: 52px;
+            border-radius: 10px;
+            background: linear-gradient(135deg, var(--accent), #4bd1ff);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800
+        }
+
+        nav {
+            display: flex;
+            gap: 12px
+        }
+
+        nav a {
+            color: var(--muted);
+            text-decoration: none;
+            padding: 8px;
+            border-radius: 8px
+        }
+
+        nav a:hover {
+            background: var(--glass);
+            color: inherit
+        }
+
+        .toggle {
+            padding: 6px 10px;
+            background: transparent;
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            border-radius: 10px;
+            color: var(--muted)
+        }
+
+        main {
+            display: grid;
+            grid-template-columns: 1fr 340px;
+            gap: 20px;
+            margin-top: 22px
+        }
+
+        .hero {
+            background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent);
+            padding: 22px;
+            border-radius: var(--radius);
+            box-shadow: 0 8px 30px rgba(2, 6, 23, 0.6)
+        }
+
+        h1 {
+            margin: 0 0 6px;
+            font-size: 28px
+        }
+
+        p.lead {
+            color: var(--muted);
+            margin: 0 0 18px
+        }
+
+        .actions {
+            display: flex;
+            gap: 10px;
+            margin-top: 14px
+        }
+
+        .btn {
+            padding: 10px 14px;
+            border-radius: 10px;
+            border: 0;
+            font-weight: 600;
+            cursor: pointer
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: #041022
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            color: var(--muted)
+        }
+
+        .sidebar {
+            display: flex;
+            flex-direction: column;
+            gap: 12px
+        }
+
+        .card {
+            background: var(--card);
+            padding: 14px;
+            border-radius: 10px
+        }
+
+        .stat {
+            display: flex;
+            justify-content: space-between;
+            align-items: center
+        }
+
+        section {
+            margin-top: 18px
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px
+        }
+
+        .project {
+            background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent);
+            padding: 12px;
+            border-radius: 10px
+        }
+
+        footer {
+            margin-top: 28px;
+            color: var(--muted);
+            font-size: 14px;
+            text-align: center
+        }
+
+        /* Responsive */
+        @media (max-width:900px) {
+            main {
+                grid-template-columns: 1fr
+            }
+
+            .logo {
+                width: 44px;
+                height: 44px
+            }
+
+            .grid {
+                grid-template-columns: 1fr
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrap">
+        <header>
+            <div class="brand">
+                <div class="logo">AR</div>
+                <div>
+                    <div style="font-weight:700">Aravind Reddy</div>
+                    <div style="font-size:12px;color:var(--muted)">Software Engineer</div>
+                </div>
+            </div>
+            <nav>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+                <button class="toggle" id="themeToggle">Toggle theme</button>
+            </nav>
+        </header>
+
+        <main>
+            <section class="hero">
+                <h1>Hello — I'm Aravind Reddy.</h1>
+                <p class="lead">Software Engineer building web apps and learning RL. This is a small portfolio/demo site
+                    you can edit and push to Git.</p>
+
+                <div class="actions">
+                    <button class="btn btn-primary" onclick="scrollToSection('projects')">See Projects</button>
+                    <a class="btn btn-outline" href="#contact">Contact Me</a>
+                </div>
+
+                <section id="about" style="margin-top:18px">
+                    <h3 style="margin:0 0 8px">About</h3>
+                    <p style="color:var(--muted);margin:0">I build user-focused web applications. Comfortable with
+                        JavaScript, Node.js, React, and fundamentals of Machine Learning and Reinforcement Learning.
+                        Currently improving full-stack skills and open to collaborations.</p>
+                </section>
+
+                <section id="projects">
+                    <h3 style="margin-top:16px">Projects</h3>
+                    <div class="grid" style="margin-top:10px">
+                        <div class="project">
+                            <strong>Portfolio Website</strong>
+                            <div style="color:var(--muted);font-size:13px;margin-top:6px">This page — single-file
+                                HTML/CSS/JS deployed on GitHub Pages.</div>
+                        </div>
+                        <div class="project">
+                            <strong>Task Manager</strong>
+                            <div style="color:var(--muted);font-size:13px;margin-top:6px">A full-stack task app with
+                                REST API and JWT authentication.</div>
+                        </div>
+                        <div class="project">
+                            <strong>RL Experiments</strong>
+                            <div style="color:var(--muted);font-size:13px;margin-top:6px">Research projects and
+                                notebooks exploring reinforcement learning algorithms.</div>
+                        </div>
+                        <div class="project">
+                            <strong>Open-source Contributions</strong>
+                            <div style="color:var(--muted);font-size:13px;margin-top:6px">Minor bugfixes and
+                                documentation improvements across public repos.</div>
+                        </div>
+                    </div>
+                </section>
+            </section>
+
+            <aside class="sidebar">
+                <div class="card">
+                    <div style="font-weight:700">Contact</div>
+                    <div style="color:var(--muted);font-size:13px;margin-top:8px">Email:
+                        aravindreddymadireddy07@gmail.com</div>
+                    <div style="color:var(--muted);font-size:13px">Phone: 9966249740</div>
+                </div>
+
+                <div class="card">
+                    <div style="font-weight:700;margin-bottom:8px">Skills</div>
+                    <div style="display:flex;gap:6px;flex-wrap:wrap">
+                        <span
+                            style="background:var(--glass);padding:6px 8px;border-radius:8px;font-size:13px;color:var(--muted)">JavaScript</span>
+                        <span
+                            style="background:var(--glass);padding:6px 8px;border-radius:8px;font-size:13px;color:var(--muted)">React</span>
+                        <span
+                            style="background:var(--glass);padding:6px 8px;border-radius:8px;font-size:13px;color:var(--muted)">Node.js</span>
+                        <span
+                            style="background:var(--glass);padding:6px 8px;border-radius:8px;font-size:13px;color:var(--muted)">Python</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div style="font-weight:700">Quick Stats</div>
+                    <div class="stat" style="margin-top:8px"><span style="color:var(--muted)">Years
+                            experience</span><strong>2+</strong></div>
+                    <div class="stat" style="margin-top:6px"><span
+                            style="color:var(--muted)">Projects</span><strong>8</strong></div>
+                </div>
+            </aside>
+        </main>
+
+        <footer>
+            <div>Made with ❤️ — feel free to fork and customize.</div>
+        </footer>
+    </div>
+
+    <script>
+        function scrollToSection(id) {
+            const el = document.getElementById(id);
+            if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        // Simple theme toggle (keeps state in localStorage)
+        const btn = document.getElementById('themeToggle');
+        const root = document.documentElement;
+        function setLight(light) {
+            if (light) {
+                root.style.setProperty('--bg', '#f6f8fb');
+                root.style.setProperty('--card', '#ffffff');
+                root.style.setProperty('--muted', '#456');
+                root.style.setProperty('--accent', '#7c5cff');
+                root.style.color = '#041022';
+                document.body.style.background = 'linear-gradient(180deg,#f8fafc 0%,var(--bg) 100%)';
+            } else {
+                root.style.setProperty('--bg', '#0f1724');
+                root.style.setProperty('--card', '#0b1220');
+                root.style.setProperty('--muted', '#9aa4b2');
+                root.style.color = '#e6eef8';
+                document.body.style.background = 'linear-gradient(180deg,#071028 0%,var(--bg) 100%)';
+            }
+        }
+        btn.addEventListener('click', () => {
+            const cur = localStorage.getItem('ar_theme') === 'light';
+            const next = !cur;
+            localStorage.setItem('ar_theme', next ? 'light' : 'dark');
+            setLight(next);
+        });
+        // init
+        setLight(localStorage.getItem('ar_theme') === 'light');
+    </script>
+</body>
+
+</html>
